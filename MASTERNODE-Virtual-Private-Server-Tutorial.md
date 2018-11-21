@@ -1,5 +1,6 @@
 
-# A hot cold setup 
+On this type of setup you will need to rent a Virtual Private Server that will mantain your node running online 24/7. You can do this on [Vultr](https://www.vultr.com/?ref=7560280)  
+
 ### With a main wallet and a rented Virtual Private Server
 
 * 100,000 YCE
@@ -65,7 +66,7 @@ We create the hidden folder where all the configuration files usually are
 We go into the root folder
 `cd ~`
 
-### Step 7) 
+### Step 8) 
 Open the myce.conf file with the following command
 
 `nano ~/.myce/myce.conf`
@@ -88,7 +89,7 @@ masternodeprivkey=myprivatekey
 Make sure to replace rpcuser & rpcpassword with your own chosen words. After pasting that information press *Control X* and following that *Y* to save your modifications. You can check what you have just did is correct by typing this on the command line: 
 `cat ~/.myce/myce.conf`
 
-### Step 8) 
+### Step 9) 
 Let's enter the folder to start our VPS node
 `cd ~/myce-2.0.0/bin`
 
@@ -98,7 +99,7 @@ And we can now start this VPS node with
 It should tell you it's starting =)
 
 
-### Step 9) 
+### Step 10) 
 Coming back to the main desktop wallet, open the Debug Console and enter the following command:
 
 `startmasternode alias 0 "alias of first masternode"`
