@@ -55,7 +55,7 @@ Restart the main wallet.
 Login now on the VPS Server with your root and password usually located on the dashboard of the service you are using. 
 
 We will download an executable with MYCE code from official github
-`sudo wget https://github.com/myceworld/myce/releases/download/2.0.0.0/myce-2.0-x86_64-linux-gnu.tar.gz`
+`https://github.com/myceworld/myce/releases/download/v2.0.0.0/myce-2.0-x86_64-linux-gnu.tar.gz`
 
 We unzip this file on the server
 `sudo tar -xvzf myce-2.0-x86_64-linux-gnu.tar.gz`
