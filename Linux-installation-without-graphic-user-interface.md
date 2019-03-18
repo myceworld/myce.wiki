@@ -12,6 +12,31 @@ Login as root user with the information you received on your terminal by typing 
 ssh root@ip_address
 ```
 
+Firewall setup defaults
+-----------------------
+UFW’s defaults are to deny all incoming connections and allow all outgoing connections. This means anyone trying to reach your cloud server would not be able to connect, while any application within the server would be able to reach the outside world.
+
+```
+ufw default deny incoming
+ufw default allow outgoing
+```
+
+Allow port 22 for ssh connection
+```
+ufw allow ssh
+```
+
+Allow port for myce node
+```
+ufw allow 23511
+```
+
+Enable Firewall
+```
+ufw enable
+```
+
+
 Download the necessary packages 
 
 ```
