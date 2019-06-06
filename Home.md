@@ -1,5 +1,5 @@
 
-# Myce 2.0
+# Myce 3.0
 
 Always remember to backup your wallet. 
 Open your current wallet > File > Backup Wallet > Save the generated wallet.dat on a safe location
