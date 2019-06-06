@@ -91,7 +91,7 @@ Make sure to replace rpcuser & rpcpassword with your own chosen words. After pas
 
 ### Step 9) 
 Let's enter the folder to start our VPS node
-`cd ~/myce/src`
+`cd ~/myce-3.0.0/bin`
 
 And we can now start this VPS node with
 `./myced -daemon`
