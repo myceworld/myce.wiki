@@ -55,10 +55,10 @@ Restart the main wallet.
 Login now on the VPS Server with your root and password usually located on the dashboard of the service you are using. 
 
 We will download an executable with MYCE code from official github
-`https://github.com/myceworld/myce/releases/download/v2.0.0.0/myce-2.0-x86_64-linux-gnu.tar.gz`
+`https://github.com/myceworld/myce/releases/download/v3.0.0.0/myce-3.0.0-x86_64-linux-gnu.tar.gz`
 
 We unzip this file on the server
-`sudo tar -xvzf myce-2.0-x86_64-linux-gnu.tar.gz`
+`sudo tar -xvzf myce-3.0.0-x86_64-linux-gnu.tar.gz`
 
 We create the hidden folder where all the configuration files usually are
 `mkdir ~/.myce`
@@ -91,7 +91,7 @@ Make sure to replace rpcuser & rpcpassword with your own chosen words. After pas
 
 ### Step 9) 
 Let's enter the folder to start our VPS node
-`cd ~/myce-2.0.0/bin`
+`cd ~/myce/src`
 
 And we can now start this VPS node with
 `./myced -daemon`
