@@ -27,7 +27,7 @@ Linux: ~/.Myce
 
 ## 4) Double click on your Myce wallet 
 
-This will start your wallet and sync the entire blockchain. You can check against the official [Myce explorer](https://explore.myce.world) the corresponding block. 
+This will start your wallet and sync the entire blockchain. You can check against the official [Myce explorer](https://explorer.myce.world) the corresponding block. 
 
 
  
