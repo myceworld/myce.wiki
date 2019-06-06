@@ -25,23 +25,7 @@ Mac OS: ~/Library/Application Support/Myce
 Linux: ~/.Myce
 ```
 
-## 4) Add fellow peer nodes to get connected immediately to the network
-
-Open _myce.conf_ inside /Myce folder and copy/paste the following
-
-```
-addnode=68.148.208.207
-addnode=51.15.196.225
-addnode=140.82.10.152
-addnode=95.179.146.127
-addnode=185.125.216.181
-addnode=209.250.237.76
-addnode=173.199.70.181
-addnode=209.97.134.194
-addnode=144.202.52.44
-```
-
-## 5) Double click on your Myce wallet 
+## 4) Double click on your Myce wallet 
 
 This will start your wallet and sync the entire blockchain. You can check against the official [Myce explorer](https://explore.myce.world) the corresponding block. 
 
