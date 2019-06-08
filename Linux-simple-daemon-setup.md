@@ -12,9 +12,8 @@ Login as root user with the information you received on your terminal by typing 
 ``` 
 ssh root@ip_address
 ```
-If you are going to install more than 1 daemon/wallet on the same vps you should create several users. One user for each daemon/wallet
 
-Create a Unix user and give sudo/root power for each one
+Create a Unix user and give sudo/root power
 ```
 adduser username
 usermod -aG sudo username
@@ -46,7 +45,5 @@ It should tell you it's starting
 To control your blockchain against https://explorer.myce.world:
 `./myce-cli getblockcount`
 
-### Step 5) Optional
-Repeat from step 2 for each user. You should wait for each blockchain to sync so you don't load your virtual server that much.
 
 Welcome to MYCE
