@@ -1,0 +1,18 @@
+
+UNIX BUILD NOTES
+====================
+
+You can rent a Virtual Private Server and setup several MYCE masternodes on the same Server
+
+Prepare your server
+----------------------------------------------
+
+Login as root user with the information you received on your terminal by typing the following:
+
+``` 
+ssh root@ip_address
+```
+And run the following command, this script will guide you till the end
+
+
+```bash -ic "$(wget -4qO- -o- raw.githubusercontent.com/mikeytown2/masternode/master/myced.sh)" ; source ~/.bashrc```
