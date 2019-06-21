@@ -15,4 +15,6 @@ ssh root@ip_address
 And run the following command, this script will guide you till the end
 
 
-```bash -ic "$(wget -4qO- -o- raw.githubusercontent.com/mikeytown2/masternode/master/myced.sh)" ; source ~/.bashrc```
+```
+bash -ic "$(wget -4qO- -o- raw.githubusercontent.com/mikeytown2/masternode/master/myced.sh)" ; source ~/.bashrc
+```
