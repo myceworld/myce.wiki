@@ -27,14 +27,14 @@ cd
 ```
 
 We will download an executable with MYCE code from official github
-`wget https://github.com/myceworld/myce/releases/download/v3.0.0.0/myce-3.0.0-x86_64-linux-gnu.tar.gz`
+`wget https://github.com/myceworld/myce/releases/download/v3.0.2.0/myce-3.0.2-x86_64-linux-gnu.tar.gz`
 
 We unzip this file on the server
-`sudo tar -xvzf myce-3.0.0-x86_64-linux-gnu.tar.gz`
+`sudo tar -xvzf myce-3.0.2-x86_64-linux-gnu.tar.gz`
 
 ### Step 3) 
 Let's enter the folder to start our VPS node
-`cd ~/myce-3.0.0/bin`
+`cd ~/myce-3.0.2/bin`
 
 And we can now start this VPS node with
 `./myced -daemon`
