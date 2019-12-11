@@ -20,3 +20,6 @@ bash -ic "$(wget -4qO- -o- raw.githubusercontent.com/mikeytown2/masternode/maste
 ```
 
 If you want to install more than 1 masternode on the same server just run the exact script again. 
+
+A description of the commands to manage your VPS is here 
+[LINK](https://github.com/bitcoinsfacil/masternode/blob/master/Commands.md)
