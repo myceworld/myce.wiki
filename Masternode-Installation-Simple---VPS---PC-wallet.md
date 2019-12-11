@@ -18,3 +18,5 @@ And run the following command, this script will guide you till the end
 ```
 bash -ic "$(wget -4qO- -o- raw.githubusercontent.com/mikeytown2/masternode/master/myced.sh)" ; source ~/.bashrc
 ```
+
+If you want to install more than 1 masternode on the same server just run the exact script again. 
