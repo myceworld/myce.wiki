@@ -27,10 +27,10 @@ cd
 ```
 
 We will download an executable with MYCE code from official github
-`wget https://github.com/myceworld/myce/releases/download/v3.0.2.0/myce-3.0.2-x86_64-linux-gnu.tar.gz`
+`wget https://github.com/myceworld/myce/releases/download/v3.0.2.0/myce-3.0.3-x86_64-linux-gnu.tar.gz`
 
 We unzip this file on the server
-`sudo tar -xvzf myce-3.0.2-x86_64-linux-gnu.tar.gz`
+`sudo tar -xvzf myce-3.0.3-x86_64-linux-gnu.tar.gz`
 
 ### Step 3) 
 Let's enter the folder to start our VPS node
