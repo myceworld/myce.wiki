@@ -34,7 +34,7 @@ We unzip this file on the server
 
 ### Step 3) 
 Let's enter the folder to start our VPS node
-`cd ~/myce-3.0.2/bin`
+`cd ~/myce-3.0.3/bin`
 
 And we can now start this VPS node with
 `./myced -daemon`
